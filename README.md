@@ -56,12 +56,9 @@ This project uses the **Chinook (Music Store)** sample database containing:
 
 ---
 
-## 📁 Project Files
+## 📁 SQL File
 
-```
-Music_Store_Analysis.sql
-README.md
-```
+👉 [Music_Store.sql](https://github.com/shivamrastogi-analyst/SQL-Learning-Journey/blob/main/Music_Store.sql)
 
 ---
 
